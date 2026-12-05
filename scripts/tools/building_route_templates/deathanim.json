@@ -1,0 +1,11 @@
+{
+  "asset": "<ASSET>",
+  "variant": "deathanim",
+  "candidate": "<MOD_ART>/buildings/<ASSET>/<ASSET>_deathanim.gr2",
+  "scope": "self-produced",
+  "slot_reference": "<REPO>/artifacts/<ASSET>/<REVISION>/before/art/buildings/<ASSET>/<ASSET>_deathanim.gr2",
+  "skeleton_mode": "exact",
+  "skeleton_tolerance": 0.0001,
+  "animation_policy": "required",
+  "_note": "pure-animation GR2: official host death curves retargeted (pivot swap + vertical scale); rotation curves untouched. Track names must bind against the slot reference skeleton"
+}

@@ -1,0 +1,16 @@
+{
+  "asset": "<ASSET>",
+  "variant": "deathmodel",
+  "candidate": "<MOD_ART>/buildings/<ASSET>/<ASSET>_deathmodel.gr2",
+  "scope": "self-produced",
+  "slot_reference": "<REPO>/artifacts/<ASSET>/<REVISION>/before/art/buildings/<ASSET>/<ASSET>_deathmodel.gr2",
+  "skeleton_mode": "exact",
+  "skeleton_tolerance": 0.0001,
+  "geometry_match": false,
+  "vertex_budget": 75000,
+  "animation_policy": "forbidden",
+  "material_xml": "<REPO>/artifacts/<ASSET>/<REVISION>/stage/art/buildings/<ASSET>/<ASSET>_deathmodel.material",
+  "materials_expected": ["mata"],
+  "texture_root": "<REPO>/artifacts/<ASSET>/<REVISION>/stage/art",
+  "_note": "surface partitioned by the HOST death-skeleton pivots (Voronoi-style); host pivot layout is the single source of fragment ownership"
+}

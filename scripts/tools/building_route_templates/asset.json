@@ -1,0 +1,17 @@
+{
+  "asset": "<ASSET>",
+  "title": "<TITLE_ZH>",
+  "stage": "donor audit passed; derivation parameters pending",
+  "parent": "<HOST_STEM>",
+  "_parent_rule": "exactly ONE host supplies skeleton / damaged.hkt physics / deathanim / construction stages / material graph; extra official buildings may contribute vertices and textures ONLY (geometry donors)",
+  "roof_archetypes": [],
+  "triangle_budget": 16000,
+  "preserve": [
+    "official host root and bone hierarchy",
+    "official host roof-surface topology and UVs kept where retained",
+    "host horizontal ground layout",
+    "runtime mesh/material slots"
+  ],
+  "supporting_states": ["con_stage3", "damaged", "deathmodel", "deathanim"],
+  "_workflow": "donor_audit.py <HOST_STEM> --art-root <OFFICIAL_ART> must return full_host before any modeling; freeze the accepted main by SHA-256 and derive every state from it; deploy only via scripts/tools/deploy_live.py; contracts under scripts/<ASSET>/contracts/ (copy from scripts/tools/building_route_templates/)"
+}

@@ -1,0 +1,29 @@
+{
+  "asset": "<ASSET>",
+  "variant": "main",
+  "candidate": "<MOD_ART>/buildings/<ASSET>/<ASSET>.gr2",
+  "scope": "self-produced",
+  "slot_reference": "<REPO>/artifacts/<ASSET>/<REVISION>/before/art/buildings/<ASSET>/<ASSET>.gr2",
+  "skeleton_mode": "exact",
+  "skeleton_tolerance": 0.0001,
+  "geometry_match": false,
+  "vertex_budget": 20000,
+  "design_size_m": [0, 0, 0],
+  "_design_note": "fill with gate-computed game display size (GR2 units_per_meter != 1; OBB in source units is larger)",
+  "animation_policy": "forbidden",
+  "material_xml": "<REPO>/artifacts/<ASSET>/<REVISION>/stage/art/buildings/<ASSET>/<ASSET>.material",
+  "materials_expected": ["mata"],
+  "materials_allowed": ["mata", "<OFFICIAL_GRAPH_ORPHAN_NODES_AS_CARRIED>"],
+  "_materials_note": "host material graph is inherited verbatim, including Maya helper nodes carried by the Max/FBX graft; list every carried name here — any extra entry FAILs",
+  "textures": [
+    {
+      "name": "BaseColor",
+      "override": "buildings\\<ASSET>\\textures\\body_BaseColor",
+      "params": [0, 0, 4, 10],
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "texture_root": "<REPO>/artifacts/<ASSET>/<REVISION>/stage/art",
+  "_route_note": "building-donor route: skeleton/root/material graph inherited from host <HOST_STEM>; see ../../../docs/WORKFLOWS_ZH.md"
+}
